@@ -4,6 +4,7 @@ CREATE TABLE usuarios (
   email VARCHAR(255) UNIQUE NOT NULL,
   nome_completo VARCHAR(255),
   funcao VARCHAR(50) NOT NULL DEFAULT 'atleta', -- 'atleta' ou 'fotografo'
+  url_foto_perfil VARCHAR(500),
   criado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   atualizado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
